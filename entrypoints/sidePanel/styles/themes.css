@@ -1,0 +1,185 @@
+/* Classic theme */
+[data-accent="classic"] {
+  --theme-hue: 0;
+
+  --primary: oklch(0.205 0 0);
+  --primary-foreground: oklch(0.985 0 0);
+
+  --secondary: oklch(0.205 0 0 / 12%);
+  --secondary-foreground: oklch(0.205 0 0);
+
+  --accent: oklch(0.205 0 0 / 18%);
+  --accent-foreground: oklch(0.205 0 0);
+
+  --ring: oklch(0.708 0 0 / 50%);
+
+  /* Sidebar */
+  --sidebar-primary: oklch(0.205 0 0);
+  --sidebar-primary-foreground: oklch(0.985 0 0);
+
+  --sidebar-accent: oklch(0.205 0 0 / 12%);
+  --sidebar-accent-foreground: oklch(0.205 0 0);
+}
+
+/* Dark variant */
+[data-accent="classic"].dark {
+  --theme-hue: 0;
+
+  --primary: oklch(0.922 0 0);
+  --primary-foreground: oklch(0.205 0 0);
+
+  --secondary: oklch(0.985 0 0 / 20%);
+  --secondary-foreground: oklch(0.985 0 0);
+
+  --accent: oklch(0.985 0 0 / 25%);
+  --accent-foreground: oklch(0.985 0 0);
+
+  --ring: oklch(0.556 0 0 / 50%);
+
+  /* Sidebar */
+  --sidebar-primary: oklch(0.985 0 0);
+  --sidebar-primary-foreground: oklch(0.205 0 0);
+
+  --sidebar-accent: oklch(0.985 0 0 / 22%);
+  --sidebar-accent-foreground: oklch(0.985 0 0);
+}
+
+/* Orange theme */
+[data-accent="orange"] {
+  --theme-hue: 55;
+  /* Accents */
+  --primary: oklch(0.7 0.22 55);
+  --primary-foreground: oklch(0.15 0.05 55);
+
+  --secondary: oklch(0.95 0.04 55 / 12%);
+  --secondary-foreground: oklch(0.55 0.22 55); /* Darkened for accessibility */
+
+  --accent: oklch(0.7 0.22 55 / 18%);
+  --accent-foreground: oklch(0.55 0.22 55); /* Darkened for accessibility */
+
+  --ring: oklch(0.7 0.22 55 / 50%);
+
+  /* Sidebar */
+  --sidebar-primary: oklch(0.7 0.22 55);
+  --sidebar-primary-foreground: oklch(0.15 0.05 55);
+
+  --sidebar-accent: oklch(0.95 0.04 55 / 12%);
+  --sidebar-accent-foreground: oklch(0.55 0.22 55);
+}
+
+/* Dark variant */
+[data-accent="orange"].dark {
+  --theme-hue: 55;
+
+  --primary: oklch(0.75 0.18 55);
+  --primary-foreground: oklch(0.12 0.04 55); /* Unified Hue */
+
+  --secondary: oklch(0.75 0.18 55 / 20%);
+  --secondary-foreground: oklch(0.75 0.18 55);
+
+  --accent: oklch(0.75 0.18 55 / 25%);
+  --accent-foreground: oklch(0.75 0.18 55);
+
+  --ring: oklch(0.75 0.18 55 / 50%);
+
+  /* Sidebar */
+  --sidebar-primary: oklch(0.75 0.18 55);
+  --sidebar-primary-foreground: oklch(0.12 0.04 55); /* Unified Hue */
+
+  --sidebar-accent: oklch(0.25 0.03 55); /* Unified Hue */
+  --sidebar-accent-foreground: oklch(0.75 0.18 55);
+}
+
+/* Vibrant theme */
+[data-accent="vibrant"] {
+  --theme-hue: 340;
+  /* Accents — L=0.55 for WCAG AA contrast on light bg */
+  --primary: oklch(0.55 0.22 340);
+  --primary-foreground: oklch(0.99 0.01 340);
+
+  --secondary: oklch(0.95 0.04 340 / 12%);
+  --secondary-foreground: oklch(0.55 0.22 340);
+
+  --accent: oklch(0.55 0.22 340 / 18%);
+  --accent-foreground: oklch(0.55 0.22 340);
+
+  --ring: oklch(0.55 0.22 340 / 50%);
+
+  /* Sidebar */
+  --sidebar-primary: oklch(0.55 0.22 340);
+  --sidebar-primary-foreground: oklch(0.99 0.01 340);
+
+  --sidebar-accent: oklch(0.95 0.04 340 / 12%);
+  --sidebar-accent-foreground: oklch(0.55 0.22 340);
+}
+
+/* Dark variant */
+[data-accent="vibrant"].dark {
+  --theme-hue: 340;
+
+  --primary: oklch(0.7 0.18 340);
+  --primary-foreground: oklch(0.12 0.04 340); /* Unified Hue */
+
+  --secondary: oklch(0.7 0.18 340 / 20%);
+  --secondary-foreground: oklch(0.7 0.18 340);
+
+  --accent: oklch(0.7 0.18 340 / 25%);
+  --accent-foreground: oklch(0.7 0.18 340);
+
+  --ring: oklch(0.7 0.18 340 / 50%);
+
+  /* Sidebar */
+  --sidebar-primary: oklch(0.7 0.18 340);
+  --sidebar-primary-foreground: oklch(0.12 0.04 340); /* Unified Hue */
+
+  --sidebar-accent: oklch(0.25 0.03 340); /* Unified Hue */
+  --sidebar-accent-foreground: oklch(0.7 0.18 340);
+}
+
+/* Voca theme */
+[data-accent="voca"] {
+  --theme-hue: 255;
+  /* Accents */
+  --primary: oklch(0.55 0.22 255);
+  --primary-foreground: oklch(0.99 0.01 255);
+
+  /* Secondary: Gumi Green for visual distinction */
+  --secondary: oklch(0.78 0.22 145 / 15%);
+  --secondary-foreground: oklch(0.5 0.22 145); /* Darkened for accessibility */
+
+  /* Accent: Rin Orange for interactive cues */
+  --accent: oklch(0.75 0.22 55 / 18%);
+  --accent-foreground: oklch(0.55 0.22 55); /* Darkened for accessibility */
+
+  --ring: oklch(0.55 0.22 255 / 50%);
+
+  /* Sidebar */
+  --sidebar-primary: oklch(0.55 0.22 255);
+  --sidebar-primary-foreground: oklch(0.99 0.01 255);
+
+  --sidebar-accent: oklch(0.95 0.04 255 / 12%);
+  --sidebar-accent-foreground: oklch(0.55 0.22 255);
+}
+
+/* Dark variant */
+[data-accent="voca"].dark {
+  --theme-hue: 255;
+  
+  --primary: oklch(0.65 0.18 255);
+  --primary-foreground: oklch(0.12 0.04 255);
+
+  --secondary: oklch(0.78 0.18 145 / 20%);
+  --secondary-foreground: oklch(0.78 0.18 145);
+
+  --accent: oklch(0.75 0.18 55 / 25%);
+  --accent-foreground: oklch(0.75 0.18 55);
+
+  --ring: oklch(0.65 0.18 255 / 50%);
+
+  /* Sidebar */
+  --sidebar-primary: oklch(0.65 0.18 255);
+  --sidebar-primary-foreground: oklch(0.12 0.04 255);
+
+  --sidebar-accent: oklch(0.25 0.03 255);
+  --sidebar-accent-foreground: oklch(0.65 0.18 255);
+}

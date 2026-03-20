@@ -1,0 +1,19 @@
+{
+  "results": {
+    "opensearch:Query": {
+      "#text": "",
+      "role": "request",
+      "searchTerms": "kjbfiahkja",
+      "startPage": "1"
+    },
+    "opensearch:totalResults": "0",
+    "opensearch:startIndex": "0",
+    "opensearch:itemsPerPage": "5",
+    "trackmatches": {
+      "track": []
+    },
+    "@attr": {
+      "for": "kjbfiahkja"
+    }
+  }
+}
